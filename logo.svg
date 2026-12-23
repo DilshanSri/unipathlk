@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="14" fill="#fff"/>
+  <!-- path climbing to a goal -->
+  <path d="M12 52 C30 52 20 36 34 36 S40 24 46 20" fill="none" stroke="#0b5d5b" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="12" cy="52" r="5" fill="#0b5d5b"/>
+  <path d="M48 7 L51 14 L58 15 L53 20 L54 27 L48 23 L42 27 L43 20 L38 15 L45 14 Z" fill="#f0b429"/>
+</svg>
