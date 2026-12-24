@@ -241,9 +241,12 @@ details .grid {
   }
 }
 
-.logo {
-  width: 64px;
-  height: 64px;
+
+  .logo {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
   margin-bottom: 12px;
   display: block;
 }
