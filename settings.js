@@ -1,6 +1,6 @@
 // Website text. {year} shows the selected year.
 const SITE = {
-  name: "Uni Path LK",
+  name: "Uni Path.LK",
   heading: "Find the degrees you can get into",
   intro: "Enter your district, A/L stream and Z-score to see matching degree programmes and universities, based on the UGC {year} cut-off marks.",
   notice: "This is not an official UGC website. The cut-off marks apply to the {year} selection and may change next year. A matching stream does not guarantee eligibility: some programmes also require particular A/L subjects, O/L results or an aptitude test, and all general entry requirements must be met. Rank is shown for reference only, because cut-offs are based on Z-score. Check the UGC handbook before making a final decision.",
