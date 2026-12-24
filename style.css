@@ -250,3 +250,16 @@ details .grid {
   margin-bottom: 12px;
   display: block;
 }
+footer {
+  background: var(--brand2);
+  color: #fff;
+  text-align: center;
+  padding: 24px 20px;
+  font-size: 14px;
+}
+footer p {
+  margin: 6px 0;
+}
+footer a {
+  color: var(--gold);
+}
