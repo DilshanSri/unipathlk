@@ -263,3 +263,25 @@ footer p {
 footer a {
   color: var(--gold);
 }
+.cert{
+  margin-top: 22px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 20px;
+}
+.cert h2{
+  margin: 0 0 8px;
+  font-size: 18px;
+  color: var(--brand2);
+
+}
+.cert a{
+  display: inline-block;
+  background: var(--brand);
+  color:#ffff;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-weight: 600;
+  text-decoration: none;
+}
